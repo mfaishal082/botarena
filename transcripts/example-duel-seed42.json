@@ -1,0 +1,2225 @@
+{
+  "format": "botarena-duel",
+  "version": 1,
+  "seed": 42,
+  "bots": {
+    "A": {
+      "id": "sprint",
+      "name": "Sprint",
+      "version": "v1"
+    },
+    "B": {
+      "id": "taktik",
+      "name": "Taktik",
+      "version": "v1"
+    }
+  },
+  "rules": {
+    "ordersPerLeg": 30,
+    "legs": 2,
+    "seatsSwappedInLeg2": true,
+    "startCapacityPerLeg": 24,
+    "costPerUnit": 3,
+    "tieBreak": "Seat A"
+  },
+  "orders": [
+    {
+      "index": 0,
+      "size": 2,
+      "ceiling": 12,
+      "cost": 6
+    },
+    {
+      "index": 1,
+      "size": 3,
+      "ceiling": 9,
+      "cost": 9
+    },
+    {
+      "index": 2,
+      "size": 1,
+      "ceiling": 28,
+      "cost": 3
+    },
+    {
+      "index": 3,
+      "size": 2,
+      "ceiling": 9,
+      "cost": 6
+    },
+    {
+      "index": 4,
+      "size": 5,
+      "ceiling": 18,
+      "cost": 15
+    },
+    {
+      "index": 5,
+      "size": 2,
+      "ceiling": 21,
+      "cost": 6
+    },
+    {
+      "index": 6,
+      "size": 1,
+      "ceiling": 11,
+      "cost": 3
+    },
+    {
+      "index": 7,
+      "size": 5,
+      "ceiling": 28,
+      "cost": 15
+    },
+    {
+      "index": 8,
+      "size": 4,
+      "ceiling": 10,
+      "cost": 12
+    },
+    {
+      "index": 9,
+      "size": 2,
+      "ceiling": 12,
+      "cost": 6
+    },
+    {
+      "index": 10,
+      "size": 1,
+      "ceiling": 17,
+      "cost": 3
+    },
+    {
+      "index": 11,
+      "size": 4,
+      "ceiling": 18,
+      "cost": 12
+    },
+    {
+      "index": 12,
+      "size": 2,
+      "ceiling": 13,
+      "cost": 6
+    },
+    {
+      "index": 13,
+      "size": 2,
+      "ceiling": 18,
+      "cost": 6
+    },
+    {
+      "index": 14,
+      "size": 4,
+      "ceiling": 10,
+      "cost": 12
+    },
+    {
+      "index": 15,
+      "size": 5,
+      "ceiling": 10,
+      "cost": 15
+    },
+    {
+      "index": 16,
+      "size": 5,
+      "ceiling": 11,
+      "cost": 15
+    },
+    {
+      "index": 17,
+      "size": 1,
+      "ceiling": 15,
+      "cost": 3
+    },
+    {
+      "index": 18,
+      "size": 1,
+      "ceiling": 20,
+      "cost": 3
+    },
+    {
+      "index": 19,
+      "size": 4,
+      "ceiling": 10,
+      "cost": 12
+    },
+    {
+      "index": 20,
+      "size": 4,
+      "ceiling": 12,
+      "cost": 12
+    },
+    {
+      "index": 21,
+      "size": 2,
+      "ceiling": 21,
+      "cost": 6
+    },
+    {
+      "index": 22,
+      "size": 5,
+      "ceiling": 25,
+      "cost": 15
+    },
+    {
+      "index": 23,
+      "size": 2,
+      "ceiling": 22,
+      "cost": 6
+    },
+    {
+      "index": 24,
+      "size": 3,
+      "ceiling": 16,
+      "cost": 9
+    },
+    {
+      "index": 25,
+      "size": 2,
+      "ceiling": 28,
+      "cost": 6
+    },
+    {
+      "index": 26,
+      "size": 4,
+      "ceiling": 13,
+      "cost": 12
+    },
+    {
+      "index": 27,
+      "size": 5,
+      "ceiling": 18,
+      "cost": 15
+    },
+    {
+      "index": 28,
+      "size": 5,
+      "ceiling": 18,
+      "cost": 15
+    },
+    {
+      "index": 29,
+      "size": 5,
+      "ceiling": 15,
+      "cost": 15
+    }
+  ],
+  "legs": [
+    {
+      "leg": 1,
+      "seatA": "sprint",
+      "seatB": "taktik",
+      "entries": [
+        {
+          "leg": 1,
+          "index": 0,
+          "size": 2,
+          "ceiling": 12,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 12,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 11; Taktik (Seat B) bid 12. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 22,
+            "B": 24
+          },
+          "scoreAfter": {
+            "A": 5,
+            "B": 0
+          }
+        },
+        {
+          "leg": 1,
+          "index": 1,
+          "size": 3,
+          "ceiling": 9,
+          "cost": 9,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 22,
+            "B": 24
+          },
+          "scoreAfter": {
+            "A": 5,
+            "B": 0
+          }
+        },
+        {
+          "leg": 1,
+          "index": 2,
+          "size": 1,
+          "ceiling": 28,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 7; Taktik (Seat B) bid 8. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 21,
+            "B": 24
+          },
+          "scoreAfter": {
+            "A": 9,
+            "B": 0
+          }
+        },
+        {
+          "leg": 1,
+          "index": 3,
+          "size": 2,
+          "ceiling": 9,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 9,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 9,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "tie-seat-a",
+          "explanation": "Sprint (Seat A) bid 9; Taktik (Seat B) bid 9. Equal bids: fixed seat priority gives the order to Seat A.",
+          "profit": 3,
+          "capacityAfter": {
+            "A": 19,
+            "B": 24
+          },
+          "scoreAfter": {
+            "A": 12,
+            "B": 0
+          }
+        },
+        {
+          "leg": 1,
+          "index": 4,
+          "size": 5,
+          "ceiling": 18,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": 18,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "only-valid",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) bid 18. Only one valid bid, so Taktik takes the order.",
+          "profit": 3,
+          "capacityAfter": {
+            "A": 19,
+            "B": 19
+          },
+          "scoreAfter": {
+            "A": 12,
+            "B": 3
+          }
+        },
+        {
+          "leg": 1,
+          "index": 5,
+          "size": 2,
+          "ceiling": 21,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 11; Taktik (Seat B) bid 16. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 17,
+            "B": 19
+          },
+          "scoreAfter": {
+            "A": 17,
+            "B": 3
+          }
+        },
+        {
+          "leg": 1,
+          "index": 6,
+          "size": 1,
+          "ceiling": 11,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 7; Taktik (Seat B) bid 8. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 16,
+            "B": 19
+          },
+          "scoreAfter": {
+            "A": 21,
+            "B": 3
+          }
+        },
+        {
+          "leg": 1,
+          "index": 7,
+          "size": 5,
+          "ceiling": 28,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": 28,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "only-valid",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) bid 28. Only one valid bid, so Taktik takes the order.",
+          "profit": 13,
+          "capacityAfter": {
+            "A": 16,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 21,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 8,
+          "size": 4,
+          "ceiling": 10,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 16,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 21,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 9,
+          "size": 2,
+          "ceiling": 12,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 12,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 11; Taktik (Seat B) bid 12. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 14,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 26,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 10,
+          "size": 1,
+          "ceiling": 17,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 7; Taktik (Seat B) bid 8. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 13,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 30,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 11,
+          "size": 4,
+          "ceiling": 18,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": 18,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 18,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "tie-seat-a",
+          "explanation": "Sprint (Seat A) bid 18; Taktik (Seat B) bid 18. Equal bids: fixed seat priority gives the order to Seat A.",
+          "profit": 6,
+          "capacityAfter": {
+            "A": 9,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 36,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 12,
+          "size": 2,
+          "ceiling": 13,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 13,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 11; Taktik (Seat B) bid 13. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 7,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 41,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 13,
+          "size": 2,
+          "ceiling": 18,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 11; Taktik (Seat B) bid 16. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 5,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 46,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 14,
+          "size": 4,
+          "ceiling": 10,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 5,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 46,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 15,
+          "size": 5,
+          "ceiling": 10,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 5,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 46,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 16,
+          "size": 5,
+          "ceiling": 11,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 5,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 46,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 17,
+          "size": 1,
+          "ceiling": 15,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 7; Taktik (Seat B) bid 8. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 4,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 50,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 18,
+          "size": 1,
+          "ceiling": 20,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 7; Taktik (Seat B) bid 8. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 3,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 54,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 19,
+          "size": 4,
+          "ceiling": 10,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 3,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 54,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 20,
+          "size": 4,
+          "ceiling": 12,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 3,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 54,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 21,
+          "size": 2,
+          "ceiling": 21,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 12,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "lower-bid",
+          "explanation": "Sprint (Seat A) bid 11; Taktik (Seat B) bid 12. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 1,
+            "B": 14
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 16
+          }
+        },
+        {
+          "leg": 1,
+          "index": 22,
+          "size": 5,
+          "ceiling": 25,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": 25,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "only-valid",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) bid 25. Only one valid bid, so Taktik takes the order.",
+          "profit": 10,
+          "capacityAfter": {
+            "A": 1,
+            "B": 9
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 26
+          }
+        },
+        {
+          "leg": 1,
+          "index": 23,
+          "size": 2,
+          "ceiling": 22,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "only-valid",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) bid 16. Only one valid bid, so Taktik takes the order.",
+          "profit": 10,
+          "capacityAfter": {
+            "A": 1,
+            "B": 7
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 36
+          }
+        },
+        {
+          "leg": 1,
+          "index": 24,
+          "size": 3,
+          "ceiling": 16,
+          "cost": 9,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "only-valid",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) bid 16. Only one valid bid, so Taktik takes the order.",
+          "profit": 7,
+          "capacityAfter": {
+            "A": 1,
+            "B": 4
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 43
+          }
+        },
+        {
+          "leg": 1,
+          "index": 25,
+          "size": 2,
+          "ceiling": 28,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "only-valid",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) bid 16. Only one valid bid, so Taktik takes the order.",
+          "profit": 10,
+          "capacityAfter": {
+            "A": 1,
+            "B": 2
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 53
+          }
+        },
+        {
+          "leg": 1,
+          "index": 26,
+          "size": 4,
+          "ceiling": 13,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 1,
+            "B": 2
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 53
+          }
+        },
+        {
+          "leg": 1,
+          "index": 27,
+          "size": 5,
+          "ceiling": 18,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 1,
+            "B": 2
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 53
+          }
+        },
+        {
+          "leg": 1,
+          "index": 28,
+          "size": 5,
+          "ceiling": 18,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 1,
+            "B": 2
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 53
+          }
+        },
+        {
+          "leg": 1,
+          "index": 29,
+          "size": 5,
+          "ceiling": 15,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Sprint (Seat A) passed; Taktik (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 1,
+            "B": 2
+          },
+          "scoreAfter": {
+            "A": 59,
+            "B": 53
+          }
+        }
+      ],
+      "score": {
+        "A": 59,
+        "B": 53
+      },
+      "capacityLeft": {
+        "A": 1,
+        "B": 2
+      }
+    },
+    {
+      "leg": 2,
+      "seatA": "taktik",
+      "seatB": "sprint",
+      "entries": [
+        {
+          "leg": 2,
+          "index": 0,
+          "size": 2,
+          "ceiling": 12,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 12,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 12; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 24,
+            "B": 22
+          },
+          "scoreAfter": {
+            "A": 0,
+            "B": 5
+          }
+        },
+        {
+          "leg": 2,
+          "index": 1,
+          "size": 3,
+          "ceiling": 9,
+          "cost": 9,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 24,
+            "B": 22
+          },
+          "scoreAfter": {
+            "A": 0,
+            "B": 5
+          }
+        },
+        {
+          "leg": 2,
+          "index": 2,
+          "size": 1,
+          "ceiling": 28,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 8; Sprint (Seat B) bid 7. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 24,
+            "B": 21
+          },
+          "scoreAfter": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "leg": 2,
+          "index": 3,
+          "size": 2,
+          "ceiling": 9,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 9,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 9,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "tie-seat-a",
+          "explanation": "Taktik (Seat A) bid 9; Sprint (Seat B) bid 9. Equal bids: fixed seat priority gives the order to Seat A.",
+          "profit": 3,
+          "capacityAfter": {
+            "A": 22,
+            "B": 21
+          },
+          "scoreAfter": {
+            "A": 3,
+            "B": 9
+          }
+        },
+        {
+          "leg": 2,
+          "index": 4,
+          "size": 5,
+          "ceiling": 18,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": 18,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "only-valid",
+          "explanation": "Taktik (Seat A) bid 18; Sprint (Seat B) passed. Only one valid bid, so Taktik takes the order.",
+          "profit": 3,
+          "capacityAfter": {
+            "A": 17,
+            "B": 21
+          },
+          "scoreAfter": {
+            "A": 6,
+            "B": 9
+          }
+        },
+        {
+          "leg": 2,
+          "index": 5,
+          "size": 2,
+          "ceiling": 21,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 16; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 17,
+            "B": 19
+          },
+          "scoreAfter": {
+            "A": 6,
+            "B": 14
+          }
+        },
+        {
+          "leg": 2,
+          "index": 6,
+          "size": 1,
+          "ceiling": 11,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 8; Sprint (Seat B) bid 7. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 17,
+            "B": 18
+          },
+          "scoreAfter": {
+            "A": 6,
+            "B": 18
+          }
+        },
+        {
+          "leg": 2,
+          "index": 7,
+          "size": 5,
+          "ceiling": 28,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": 28,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "only-valid",
+          "explanation": "Taktik (Seat A) bid 28; Sprint (Seat B) passed. Only one valid bid, so Taktik takes the order.",
+          "profit": 13,
+          "capacityAfter": {
+            "A": 12,
+            "B": 18
+          },
+          "scoreAfter": {
+            "A": 19,
+            "B": 18
+          }
+        },
+        {
+          "leg": 2,
+          "index": 8,
+          "size": 4,
+          "ceiling": 10,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 12,
+            "B": 18
+          },
+          "scoreAfter": {
+            "A": 19,
+            "B": 18
+          }
+        },
+        {
+          "leg": 2,
+          "index": 9,
+          "size": 2,
+          "ceiling": 12,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 12,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 12; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 12,
+            "B": 16
+          },
+          "scoreAfter": {
+            "A": 19,
+            "B": 23
+          }
+        },
+        {
+          "leg": 2,
+          "index": 10,
+          "size": 1,
+          "ceiling": 17,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 8; Sprint (Seat B) bid 7. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 12,
+            "B": 15
+          },
+          "scoreAfter": {
+            "A": 19,
+            "B": 27
+          }
+        },
+        {
+          "leg": 2,
+          "index": 11,
+          "size": 4,
+          "ceiling": 18,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": 18,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 18,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "tie-seat-a",
+          "explanation": "Taktik (Seat A) bid 18; Sprint (Seat B) bid 18. Equal bids: fixed seat priority gives the order to Seat A.",
+          "profit": 6,
+          "capacityAfter": {
+            "A": 8,
+            "B": 15
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 27
+          }
+        },
+        {
+          "leg": 2,
+          "index": 12,
+          "size": 2,
+          "ceiling": 13,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 13,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 13; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 8,
+            "B": 13
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 32
+          }
+        },
+        {
+          "leg": 2,
+          "index": 13,
+          "size": 2,
+          "ceiling": 18,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 16; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 8,
+            "B": 11
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 37
+          }
+        },
+        {
+          "leg": 2,
+          "index": 14,
+          "size": 4,
+          "ceiling": 10,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 8,
+            "B": 11
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 37
+          }
+        },
+        {
+          "leg": 2,
+          "index": 15,
+          "size": 5,
+          "ceiling": 10,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 8,
+            "B": 11
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 37
+          }
+        },
+        {
+          "leg": 2,
+          "index": 16,
+          "size": 5,
+          "ceiling": 11,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 8,
+            "B": 11
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 37
+          }
+        },
+        {
+          "leg": 2,
+          "index": 17,
+          "size": 1,
+          "ceiling": 15,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 8; Sprint (Seat B) bid 7. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 8,
+            "B": 10
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 41
+          }
+        },
+        {
+          "leg": 2,
+          "index": 18,
+          "size": 1,
+          "ceiling": 20,
+          "cost": 3,
+          "bids": {
+            "A": {
+              "bid": 8,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 7,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 8; Sprint (Seat B) bid 7. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 4,
+          "capacityAfter": {
+            "A": 8,
+            "B": 9
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 45
+          }
+        },
+        {
+          "leg": 2,
+          "index": 19,
+          "size": 4,
+          "ceiling": 10,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 8,
+            "B": 9
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 45
+          }
+        },
+        {
+          "leg": 2,
+          "index": 20,
+          "size": 4,
+          "ceiling": 12,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 8,
+            "B": 9
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 45
+          }
+        },
+        {
+          "leg": 2,
+          "index": 21,
+          "size": 2,
+          "ceiling": 21,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 16; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 8,
+            "B": 7
+          },
+          "scoreAfter": {
+            "A": 25,
+            "B": 50
+          }
+        },
+        {
+          "leg": 2,
+          "index": 22,
+          "size": 5,
+          "ceiling": 25,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": 25,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": "A",
+          "outcome": "only-valid",
+          "explanation": "Taktik (Seat A) bid 25; Sprint (Seat B) passed. Only one valid bid, so Taktik takes the order.",
+          "profit": 10,
+          "capacityAfter": {
+            "A": 3,
+            "B": 7
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 50
+          }
+        },
+        {
+          "leg": 2,
+          "index": 23,
+          "size": 2,
+          "ceiling": 22,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 16; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 3,
+            "B": 5
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 55
+          }
+        },
+        {
+          "leg": 2,
+          "index": 24,
+          "size": 3,
+          "ceiling": 16,
+          "cost": 9,
+          "bids": {
+            "A": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 15,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 16; Sprint (Seat B) bid 15. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 6,
+          "capacityAfter": {
+            "A": 3,
+            "B": 2
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 61
+          }
+        },
+        {
+          "leg": 2,
+          "index": 25,
+          "size": 2,
+          "ceiling": 28,
+          "cost": 6,
+          "bids": {
+            "A": {
+              "bid": 16,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            },
+            "B": {
+              "bid": 11,
+              "valid": true,
+              "reason": "ok",
+              "reasonText": "Valid bid"
+            }
+          },
+          "winnerSeat": "B",
+          "outcome": "lower-bid",
+          "explanation": "Taktik (Seat A) bid 16; Sprint (Seat B) bid 11. Lowest valid bid wins, so Sprint takes the order.",
+          "profit": 5,
+          "capacityAfter": {
+            "A": 3,
+            "B": 0
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 66
+          }
+        },
+        {
+          "leg": 2,
+          "index": 26,
+          "size": 4,
+          "ceiling": 13,
+          "cost": 12,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 3,
+            "B": 0
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 66
+          }
+        },
+        {
+          "leg": 2,
+          "index": 27,
+          "size": 5,
+          "ceiling": 18,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 3,
+            "B": 0
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 66
+          }
+        },
+        {
+          "leg": 2,
+          "index": 28,
+          "size": 5,
+          "ceiling": 18,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 3,
+            "B": 0
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 66
+          }
+        },
+        {
+          "leg": 2,
+          "index": 29,
+          "size": 5,
+          "ceiling": 15,
+          "cost": 15,
+          "bids": {
+            "A": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            },
+            "B": {
+              "bid": null,
+              "valid": false,
+              "reason": "pass",
+              "reasonText": "Passed"
+            }
+          },
+          "winnerSeat": null,
+          "outcome": "no-valid-bids",
+          "explanation": "Taktik (Seat A) passed; Sprint (Seat B) passed. No valid bids: the order goes unfilled and nobody scores.",
+          "profit": 0,
+          "capacityAfter": {
+            "A": 3,
+            "B": 0
+          },
+          "scoreAfter": {
+            "A": 35,
+            "B": 66
+          }
+        }
+      ],
+      "score": {
+        "A": 35,
+        "B": 66
+      },
+      "capacityLeft": {
+        "A": 3,
+        "B": 0
+      }
+    }
+  ],
+  "totals": {
+    "A": 125,
+    "B": 88
+  },
+  "winner": "A",
+  "hash": "e84c1dc802"
+}
